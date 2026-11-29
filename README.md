@@ -1,4 +1,5 @@
 # The New SpawnMenu
+
 A New SpawnMenu for Garry's Mod with a minimalistic design with user-friendly functionality. Development is only at the alpha stage, so errors/flaws are possible. The addon will be improved over time!
 
 | Functionality | Status |
@@ -23,9 +24,9 @@ A New SpawnMenu for Garry's Mod with a minimalistic design with user-friendly fu
 <img width="1920" height="1080" alt="spawnmenu-5" src="https://github.com/user-attachments/assets/47dcddbc-f5b3-45cc-9549-1533c39990ba" />
 
 ## ⚙️ Steam Workshop
+
 [Subscribe or add to the collection at Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3594346953)
 
 ## 🔐 License
-This project is under the GNU General Public License v3.0 - see the [LICENSE](LICENSE) file for details.
 
-Copyright (C) 2026 darkfated.
+The project is distributed under the [**GNU General Public License v3.0**](LICENSE).
